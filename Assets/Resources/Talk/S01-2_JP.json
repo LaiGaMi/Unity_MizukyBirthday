@@ -1,0 +1,635 @@
+{
+  "dialogues": [
+  
+        {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "？？？の「セカイ」"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "……ここは……？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "さっき……突然、強い光があったのを覚えてる。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_b", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+	  "sound": "walk",
+      "name": "瑞希",
+      "talk": "奏？まふゆ？絵名？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_b", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+	  "sound": "walk",
+      "name": "瑞希",
+      "talk": "誰かいるの——？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "……"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_b", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "……静かだな。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "ここ……まだ「セカイ」の中なのかな？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_b", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "でも、どこか違う気がする……"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "……ん？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+	  "sound": "walk",
+      "name": "瑞希",
+      "talk": "これは……"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "リボン、包装紙……それにケーキの箱？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "これ……さっき見たものじゃない？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "もしかして、ここは絵名たちが準備してたものと関係があるのかな……？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": false},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "……やっと来たね。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_s", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": false},
+      "name": "瑞希",
+      "talk": "……！"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_s", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "初音ミク",
+      "talk": "怖がらなくていいよ。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "瑞希",
+      "talk": "ミク！？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "初音ミク",
+      "talk": "うん。私だよ。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "瑞希",
+      "talk": "どうしてここにいるの？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "初音ミク",
+      "talk": "ここは……私が生まれた場所だから。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "瑞希",
+      "talk": "生まれた場所……？"
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "初音ミク",
+      "talk": "私は、あなたたちの世界の初音ミクじゃない。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "初音ミク",
+      "talk": "ここは、驚きの「セカイ」。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_b", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "瑞希",
+      "talk": "驚きの……「セカイ」？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_b", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "初音ミク",
+      "talk": "うん。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "25時のみんなが、瑞希のためにサプライズを用意したいという願いから、少しずつ生まれた世界なんだ。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "……"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_b", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "だから……ここは私たちの「セカイ」にこんなに似てるんだ。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "そうだよ。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "でも……この「セカイ」はまだ完成していない。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "願いの欠片があなたたちをここへ呼び寄せたことで、この「セカイ」は本来あるべきバランスを失ってしまった。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_b", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "……暴走しちゃったの？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_b", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "初音ミク",
+      "talk": "うん。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_b", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "初音ミク",
+      "talk": "私たちも……その暴走した力の影響を受けてしまった。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_b", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "瑞希",
+      "talk": "あなたも……？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "私も、ここにいる他のみんなも、意識のないたくさんの個体に分裂してしまった。"
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "v02_n", "focus": false},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "v03_s", "focus": false},
+      "name": "初音ミク",
+      "talk": "MEIKO、KAITO……"
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "v04_r", "focus": false},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "v05_s", "focus": false},
+      "name": "初音ミク",
+      "talk": "リンとレン、ルカ……"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "分裂したみんなが知っているのは、ただ一つ——"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "驚きの「セカイ」の役割を果たすこと。そしてサプライズを作るために、あなたたちを連れ去ること……"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "……！"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "瑞希",
+      "talk": "じゃあ、奏たちは……本当に連れ去られたの？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "初音ミク",
+      "talk": "そうだよ。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "初音ミク",
+      "talk": "あなたにしか、みんなを救えない。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_b", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "瑞希",
+      "talk": "どうして私なの……"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "この世界は、あなたへのサプライズのために生まれたから。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "そしてあなたは……この願いにとって一番大切な人だから。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_b", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "……"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "じゃあ、私はどうすればいいの？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "願いの力を使うの。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "この世界の願いはまだ消えていない。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "暴走したサプライズを見つけて、本来の願いを取り戻させれば……"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "元の姿に戻すことができる。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_b", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "でも……どうやってその願いを見つければいいの？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "近づけば、きっと分かるよ。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "あなたの心が、答えを教えてくれる。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_h", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "……なんだか「セカイ」らしい話だね。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "よし。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "みんなが私のために用意してくれたサプライズなら、このまま放っておくわけにはいかないよね～"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "奏、まふゆ、絵名をみんな見つけ出す！"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "……うん。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "もっとたくさんの願いを修復できれば、あなたの力ももっと強くなる。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "修復された存在たちも、自分たちの願いをあなたに託してくれる。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "つまり……たくさんの人を元に戻せば、それだけたくさんの力が使えるってこと？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "うん。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_h", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "それなら、時間を無駄にしてる暇はないね。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "瑞希",
+      "talk": "行こう、ミク。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "瑞希",
+      "talk": "一緒にこの「セカイ」を直そう！"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "初音ミク",
+      "talk": "……うん。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+	  "sound": "run",
+	  "bgm": "004",
+      "name": "",
+      "talk": "遠くから、足音が響いてくる……"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "……ちょっと待って。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "何か聞こえた気がする。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "初音ミク",
+      "talk": "……来た。"
+    },
+    {
+      "background": "BG03",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "初音ミク",
+      "talk": "暴走したサプライズが……やってきた。"
+    },
+    {
+      "background": "BG03",
+      "ch01": {"id": "mzk_s", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "瑞希",
+      "talk": "うわっ！これ全部！？"
+    },
+    {
+      "background": "BG03",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "瑞希",
+      "talk": "驚いてても仕方ない……よし、それじゃ願いを修復しよう。"
+    },
+    {
+      "background": "BG03",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "瑞希",
+      "talk": "みんなを……一人ずつ連れ戻す！"
+    }
+	
+  ]
+}

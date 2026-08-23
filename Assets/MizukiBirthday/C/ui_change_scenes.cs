@@ -36,6 +36,25 @@ public class ui_change_scenes : MonoBehaviour
                 return;
             }
         }
+		
+		if (restart)
+        {
+            mizuki.att01 = 1;
+            mizuki.att02 = 0;
+            mizuki.att03 = 0;
+            mizuki.att04 = 0;
+            mizuki.att05 = 0;
+            mizuki.att06 = 0;
+            mizuki.att07 = 0;
+
+            mizuki.level = 0;
+            mizuki.exp = 0;
+
+            mizuki.card = 0;
+            mizuki.cardMax = 0;
+
+            mizuki.Time = 0;
+        }
 
         TransitionManager.Instance().Transition(
             targetScene,

@@ -385,6 +385,7 @@ GameObject:
   - component: {fileID: 260676396}
   - component: {fileID: 260676395}
   - component: {fileID: 260676394}
+  - component: {fileID: 260676398}
   m_Layer: 5
   m_Name: Back
   m_TagString: Untagged
@@ -535,6 +536,30 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 260676392}
   m_CullTransparentMesh: 1
+--- !u!114 &260676398
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 260676392}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9582ea096b63cf04da4abe47ced3064f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  useText: 1
+  text: {fileID: 788033242}
+  texts:
+  - "\u56DE\u5230\u6A19\u984C"
+  - Back to Title
+  - "\u30BF\u30A4\u30C8\u30EB\u306B\u623B\u308B"
+  useImage: 0
+  image: {fileID: 0}
+  images:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
 --- !u!1 &357173587
 GameObject:
   m_ObjectHideFlags: 0
@@ -775,6 +800,7 @@ GameObject:
   - component: {fileID: 493000801}
   - component: {fileID: 493000800}
   - component: {fileID: 493000804}
+  - component: {fileID: 493000805}
   m_Layer: 5
   m_Name: Restart
   m_TagString: Untagged
@@ -952,6 +978,30 @@ MonoBehaviour:
   enableSave: 0
   enableTimeCounter: 0
   enableSC: 0
+--- !u!114 &493000805
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 493000798}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9582ea096b63cf04da4abe47ced3064f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  useText: 1
+  text: {fileID: 407178298}
+  texts:
+  - "\u518D\u6B21\u6311\u6230"
+  - Retry
+  - "\u518D\u6311\u6226"
+  useImage: 0
+  image: {fileID: 0}
+  images:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0

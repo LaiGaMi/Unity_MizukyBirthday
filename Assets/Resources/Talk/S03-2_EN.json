@@ -1,0 +1,639 @@
+{
+  "dialogues": [
+  
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "The Surprise \"Sekai\""
+    },
+	{
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "Mysterious Platform"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "At the other end of the road stood a huge platform floating amidst the mist."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "……Where are we?"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "knd_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Kanade",
+      "talk": "I don't know……"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "The wish here……it's so strong."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mfy_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mafuyu",
+      "talk": "……And this is the only place that still seems relatively intact."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Wait……"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_s", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "There's someone over there!"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Ena",
+      "talk": "……Mizuki?"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Ena!"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_h", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Thank goodness……you're really here!"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Ena",
+      "talk": "……You finally made it."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Are you okay?"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Ena",
+      "talk": "……I'm fine."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Then I'll go right now—"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "mzk_s", "focus": true},
+      "ch02": {"id": "v05_hr", "focus": false},
+      "ch03": {"id": "ena_a", "focus": true},
+      "name": "",
+      "talk": "Suddenly, a mysterious giant creature burst out from beneath the platform, blocking the way between Mizuki and Ena."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_s", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Ah!?"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": false},
+      "ch02": {"id": "mzk_s", "focus": true},
+      "ch03": {"id": "000", "focus": false},
+      "name": "Mizuki",
+      "talk": "What is this thing!?"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "v05_hr", "focus": false},
+      "ch02": {"id": "ena_a", "focus": true},
+      "ch03": {"id": "v05_hl", "focus": false},
+      "name": "Ena",
+      "talk": "Mizuki! Don't come any closer!"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_s", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Ena!"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "v05_hr", "focus": false},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v05_hl", "focus": false},
+      "name": "",
+      "talk": "The giant creature slowly moved, blocking the path to Ena."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Damn it……!"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_b", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "You're trying to stop me again!?"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "v05_hr", "focus": false},
+      "ch02": {"id": "v05_s", "focus": false},
+      "ch03": {"id": "v05_hl", "focus": false},
+	  "bgm": "boss",
+      "name": "???",
+      "talk": "Hehehe……"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "v05_hr", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "v05_hl", "focus": true},
+      "name": "???",
+      "talk": "Don't get so angry."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "……Luka?"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "v05_hr", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "v05_hl", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "That's right."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_s", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "But……strictly speaking, I'm not the Luka you know right now."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Then what are you?"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "I'm one of the administrators of this sekai."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "v05_hl", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "I'm responsible for making surprises happen, as well as keeping this sekai running."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "Of course……"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "v05_hr", "focus": true},
+      "ch02": {"id": "v05_s", "focus": true},
+      "ch03": {"id": "v05_hl", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "I have to have a little fun every now and then."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_s", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "So you made these tentacles too!?"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "Something like that."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "But I think you've already noticed, haven't you?"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Noticed what?"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "v05_hr", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "Those surprises you've encountered along the way."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "v05_hl", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "And the companions you've found."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "……"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "Actually, the members of 25-ji are doing something right now."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "25-ji……?"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "Yes."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "v05_hr", "focus": true},
+      "ch02": {"id": "v05_s", "focus": true},
+      "ch03": {"id": "v05_hl", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "They're preparing a surprise birthday party for you."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "……A surprise birthday party?"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "v05_hl", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "That's right."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "v05_hr", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "They want to give you the best birthday surprise possible."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "v05_hr", "focus": true},
+      "ch02": {"id": "v05_s", "focus": true},
+      "ch03": {"id": "v05_hl", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "That's why their wishes eventually merged together and created this sekai."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "……I see."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_h", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "No wonder……"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_h", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "I had a feeling everyone was secretly up to something today."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "So……it was all for my birthday."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "Touched, aren't you?"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_h", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Yeah……"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "But since it's a birthday surprise, I can't spoil the surprise now, can I?"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "Hehe, you certainly know how to play along."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "v05_hr", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "v05_hl", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "But moving forward won't be that easy."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "……What are you planning to do?"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "It's simple."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_s", "focus": true},
+      "ch03": {"id": "v05_hl", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "If you can beat me."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "v05_hr", "focus": true},
+      "ch02": {"id": "v05_s", "focus": true},
+      "ch03": {"id": "v05_hl", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "I'll let you take Ena with you."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "v05_hr", "focus": true},
+      "ch02": {"id": "ena_a", "focus": true},
+      "ch03": {"id": "v05_hl", "focus": true},
+      "name": "Ena",
+      "talk": "What!?"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_s", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Really?"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "Of course."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "v05_hr", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "And not just Ena."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "v05_hr", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "v05_hl", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "If you can beat me, this sekai will return to the way it was, too."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_h", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "……So that means there's only one last step."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "That's right."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "v05_hr", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "v05_hl", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "So……are you ready?"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Of course."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "I'll definitely beat you."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Then I'll take Ena back with me."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "And I'll make sure to cherish the surprise everyone prepared for me……!"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "Then—"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "v05_hr", "focus": true},
+      "ch02": {"id": "v05_s", "focus": true},
+      "ch03": {"id": "v05_hl", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "The final game of the Surprise “Sekai.”"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "v05_hr", "focus": true},
+      "ch02": {"id": "v05_s", "focus": true},
+      "ch03": {"id": "v05_hl", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "Let's begin."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Bring it on!"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "I'll turn everyone's surprise into the best birthday memory ever!"
+    }
+	
+  ]
+}

@@ -1,0 +1,522 @@
+{
+  "dialogues": [
+  
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "サプライズの「セカイ」"
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+	  "sound": "walk",
+      "name": "",
+      "talk": "道中、瑞希はたくさんの暴走したサプライズに出会った。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "またひとつ、直った……"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "瑞希",
+      "talk": "うん！"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "瑞希",
+      "talk": "まだこの世界で一体何が起こっているのか、よく分からないけど……"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "瑞希",
+      "talk": "でも、こうしているうちに、願いの力をどんどん使えるようになってきた気がする～"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "あなたがその願いに応えてもらったからだよ。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "願いの……応え？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "うん。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "誰かが心から何かを望めば、その願いは力を残すの。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "初音ミク",
+      "talk": "そしてあなたは、その力を少しずつ取り戻しているんだよ。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "瑞希",
+      "talk": "なるほど……"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "瑞希",
+      "talk": "じゃあ、このまま続けていけば、きっとみんなを見つけられるよね？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "初音ミク",
+      "talk": "……たぶんね。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "瑞希",
+      "talk": "たぶん？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "初音ミク",
+      "talk": "私も、この世界が一体どうなってしまったのか分からないから。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "初音ミク",
+      "talk": "私にできるのは、私が知っていることをあなたに伝えることだけ。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "瑞希",
+      "talk": "大丈夫だよ～"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "瑞希",
+      "talk": "少なくとも今は、ひとりじゃないからね。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "初音ミク",
+      "talk": "……うん。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "初音ミク",
+      "talk": "私も瑞希の力になれて嬉しいよ。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "瑞希",
+      "talk": "えへへ、じゃあこのまま進もう！"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+	  "sound": "walk",
+      "name": "瑞希",
+      "talk": "待って……"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "何か聞こえない？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "初音ミク",
+      "talk": "……声？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "瑞希",
+      "talk": "たぶん……人の声。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "……！"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "前にいる。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "……まさか……"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+	  "sound": "run",
+      "name": "瑞希",
+      "talk": "まふゆ！？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mfy_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "まふゆ",
+      "talk": "……瑞希？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "瑞希",
+      "talk": "まふゆ！"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "瑞希",
+      "talk": "大丈夫！？　怪我はない？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "まふゆ",
+      "talk": "……ない。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "瑞希",
+      "talk": "よかった……"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "瑞希",
+      "talk": "何かあったのかと思ったよ。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "まふゆ",
+      "talk": "……私も何が起きたのか分からない。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "まふゆ",
+      "talk": "目が覚めてから、ずっとここにいたの。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "まふゆ",
+      "talk": "その後……いくつか変なものが近づいてきた。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "瑞希",
+      "talk": "変なもの？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "まふゆ",
+      "talk": "うん……"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "まふゆ",
+      "talk": "ミクたちによく似ていた。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "まふゆ",
+      "talk": "でも……どこか違うみたいだった。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_b", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "瑞希",
+      "talk": "うん、この世界のミクたちだよ。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "瑞希",
+      "talk": "私たちは今、サプライズの「セカイ」にいるの。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "瑞希",
+      "talk": "でも、もう大丈夫。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "瑞希",
+      "talk": "奏と絵名もきっと見つけるから。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "まふゆ",
+      "talk": "……うん。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "まふゆ",
+      "talk": "瑞希……ありがとう。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "瑞希",
+      "talk": "気にしないで～"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "瑞希",
+      "talk": "私たち、仲間なんだから！"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "……あれ？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_s", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "あそこ、いつの間に道ができたの？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mfy_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "まふゆ",
+      "talk": "……さっきまではなかった。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "どうやら、この世界はまた変わったみたいだね。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "それに……あっちの願いのほうが、ここよりずっと強く感じる。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "まふゆ",
+      "talk": "……危険なの？"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "瑞希",
+      "talk": "……分からない。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "瑞希",
+      "talk": "でも、奏と絵名がまだあそこにいる。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "瑞希",
+      "talk": "だから……前に進むしかないよ。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "まふゆ",
+      "talk": "……私も一緒に行く。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "瑞希",
+      "talk": "うん！"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+	  "sound": "walk",
+      "name": "",
+      "talk": "彼女たちは新しく現れた道へと歩いていった。"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "道の先で彼女たちを待っていたのは、今まで見たことのない景色だった……"
+    }
+	
+  ]
+}

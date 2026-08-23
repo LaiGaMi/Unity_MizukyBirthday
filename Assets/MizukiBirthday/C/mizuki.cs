@@ -27,4 +27,7 @@ public static class mizuki
 	// 設定
 	public static float musicVolume = 1f;
 	public static float seVolume = 1f;
+	
+	//語言
+	public static int language = 0;
 }

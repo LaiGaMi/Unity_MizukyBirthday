@@ -1,0 +1,635 @@
+{
+  "dialogues": [
+  
+        {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "??? \"Sekai\""
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "...Where is this...?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "I remember... there was a sudden flash of light."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_b", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+	  "sound": "walk",
+      "name": "Mizuki",
+      "talk": "Kanade? Mafuyu? Ena?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_b", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+	  "sound": "walk",
+      "name": "Mizuki",
+      "talk": "Is anyone there—?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "..."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_b", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "...It's so quiet."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "We're... still in the \"Sekai,\" aren't we?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_b", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "But something feels... different."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "...Hm?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+	  "sound": "walk",
+      "name": "Mizuki",
+      "talk": "What are these...?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Ribbons, wrapping paper... and a cake box?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Aren't these... the things I just saw?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Could this place have something to do with the things Ena and the others were preparing...?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": false},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "...You've finally arrived."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_s", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": false},
+      "name": "Mizuki",
+      "talk": "...!"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_s", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "Don't be afraid."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Miku!?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "Yes. It's me."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "What are you doing here?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "Because this place... is where I was born."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Where you were born...?"
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "I'm not the Hatsune Miku from your sekai."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "This is the \"Sekai\" of Surprises."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_b", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "The \"Sekai\" of... Surprises?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_b", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "Yes."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "It's a sekai that slowly formed from the wishes of everyone in Nightcord at 25:00, who wanted to prepare a surprise for Mizuki."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "..."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_b", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "So... that's why this place looks so much like our \"Sekai.\""
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "That's right."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "But... this \"Sekai\" isn't complete yet."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "The fragments of wishes brought you here, disrupting the balance this \"Sekai\" was supposed to have."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_b", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "...It went out of control?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_b", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "Yes."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_b", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "Even we... were affected by this uncontrolled power."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_b", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "You...?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "Everyone here, including me, was split into countless individuals without consciousness."
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "v02_n", "focus": false},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "v03_s", "focus": false},
+      "name": "Hatsune Miku",
+      "talk": "MEIKO, KAITO..."
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "v04_r", "focus": false},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "v05_s", "focus": false},
+      "name": "Hatsune Miku",
+      "talk": "Rin, Len, Luka..."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "After splitting apart, they only knew one thing—"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "To fulfill their duties in the \"Sekai\" of Surprises, taking you away in order to create surprises..."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "...!"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "So Kanade and the others... really were taken away?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "Yes."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "Only you can save them."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_b", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Why me...?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "Because this sekai was born for your surprise."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "And you... are the most important person in that wish."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_b", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "..."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Then what am I supposed to do?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "Use the power of wishes."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "The wishes of this sekai have not disappeared yet."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "As long as you find those out-of-control surprises and help them rediscover their original wishes..."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "They can return to their original forms."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_b", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "But... how am I supposed to find those wishes?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "You'll know when you get close to them."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "Your heart will tell you the answer."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_h", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "...Sounds like something that would happen in a \"Sekai,\" doesn't it?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Alright."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "If this is a surprise everyone prepared for me, I can't just leave it like this~"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "I'm going to bring Kanade, Mafuyu, and Ena back!"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "...Yeah."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "If you restore more wishes, your power will grow stronger as well."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "Those who have been restored will also entrust their wishes to you."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "So... the more people I restore, the more power I can use?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "Yes."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_h", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Then we can't waste any more time."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Let's go, Miku."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Let's fix this \"Sekai\" together!"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "...Okay."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+	  "sound": "run",
+	  "bgm": "004",
+      "name": "",
+      "talk": "The sound of footsteps echoes from afar..."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "...Wait."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "I think I heard something."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "...They're here."
+    },
+    {
+      "background": "BG03",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "The out-of-control surprises... have found us."
+    },
+    {
+      "background": "BG03",
+      "ch01": {"id": "mzk_s", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Whoa! Are all of these them?!"
+    },
+    {
+      "background": "BG03",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Being surprised won't help... Alright, let's start restoring their wishes."
+    },
+    {
+      "background": "BG03",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "I'll bring everyone... back, one by one!"
+    }
+	
+  ]
+}

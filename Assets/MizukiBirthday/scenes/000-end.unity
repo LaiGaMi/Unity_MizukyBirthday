@@ -283,6 +283,10 @@ MonoBehaviour:
   timeText: {fileID: 109001867}
   prefixText: "\u901A\u95DC\u7528\u6642\uFF1A"
   suffixText: 
+  prefixTextEnglish: 'Game Time: '
+  suffixTextEnglish: 
+  prefixTextJapanese: "\u30B2\u30FC\u30E0\u6642\u9593\uFF1A"
+  suffixTextJapanese: 
 --- !u!114 &109001867
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -782,6 +786,7 @@ GameObject:
   - component: {fileID: 493000802}
   - component: {fileID: 493000801}
   - component: {fileID: 493000800}
+  - component: {fileID: 493000804}
   m_Layer: 5
   m_Name: Start
   m_TagString: Untagged
@@ -932,6 +937,30 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 493000798}
   m_CullTransparentMesh: 1
+--- !u!114 &493000804
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 493000798}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9582ea096b63cf04da4abe47ced3064f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  useText: 1
+  text: {fileID: 407178298}
+  texts:
+  - "\u56DE\u5230\u6A19\u984C"
+  - Back to Title
+  - "\u30BF\u30A4\u30C8\u30EB\u306B\u623B\u308B"
+  useImage: 0
+  image: {fileID: 0}
+  images:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -1362,6 +1391,7 @@ GameObject:
   - component: {fileID: 838584733}
   - component: {fileID: 838584735}
   - component: {fileID: 838584734}
+  - component: {fileID: 838584736}
   m_Layer: 5
   m_Name: END TEXT
   m_TagString: Untagged
@@ -1431,6 +1461,36 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 838584732}
   m_CullTransparentMesh: 1
+--- !u!114 &838584736
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 838584732}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9582ea096b63cf04da4abe47ced3064f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  useText: 1
+  text: {fileID: 838584734}
+  texts:
+  - "\u606D\u559C\u6210\u529F\u901A\u95DC\n\u5E0C\u671B\u5C45\u6C11\u5011\u73A9\u5F97\u958B\u5FC3\nBy
+    \u8CF4\u560E\u7C73"
+  - 'You cleared the game!
+
+    Hope Everyone Had Fun!
+
+    By LaiGaMi'
+  - "\u30AF\u30EA\u30A2\u304A\u3081\u3067\u3068\u3046\uFF01\r\n\u307F\u3093\u306A\u697D\u3057\u3081\u305F\u304B\u306A\uFF1F\r\n\u8CF4\u560E\u7C73
+    \u5236\u4F5C"
+  useImage: 0
+  image: {fileID: 0}
+  images:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
 --- !u!1 &901762949
 GameObject:
   m_ObjectHideFlags: 0
@@ -1585,6 +1645,7 @@ GameObject:
   - component: {fileID: 929074875}
   - component: {fileID: 929074877}
   - component: {fileID: 929074876}
+  - component: {fileID: 929074878}
   m_Layer: 5
   m_Name: END TEXT (1)
   m_TagString: Untagged
@@ -1653,6 +1714,30 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 929074874}
   m_CullTransparentMesh: 1
+--- !u!114 &929074878
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 929074874}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9582ea096b63cf04da4abe47ced3064f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  useText: 1
+  text: {fileID: 929074876}
+  texts:
+  - "\uFF08\u5B8C\u6574\u8CC0\u5716\u53EF\u4EE5\u5230\u793E\u7FA4\u6B23\u8CDE\uFF09"
+  - (Full art on social media)
+  - "\uFF08\u5B8C\u5168\u7248\u306FSNS\u3067\uFF09"
+  useImage: 0
+  image: {fileID: 0}
+  images:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
 --- !u!1 &1131269863
 GameObject:
   m_ObjectHideFlags: 0
@@ -2300,6 +2385,7 @@ GameObject:
   - component: {fileID: 1916360359}
   - component: {fileID: 1916360360}
   - component: {fileID: 1916360361}
+  - component: {fileID: 1916360362}
   m_Layer: 5
   m_Name: LOGO
   m_TagString: Untagged
@@ -2378,6 +2464,30 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   maxAngle: 3
   rotateSpeed: 1.5
+--- !u!114 &1916360362
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1916360357}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9582ea096b63cf04da4abe47ced3064f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  useText: 0
+  text: {fileID: 0}
+  texts:
+  - 
+  - 
+  - 
+  useImage: 1
+  image: {fileID: 1916360360}
+  images:
+  - {fileID: 4855796935591688104, guid: bcb8761c730b0dd4289e3cd6172bed47, type: 3}
+  - {fileID: -1233297734991111771, guid: 30a2c2f860cf8e44fad49c1fa6d4c0cd, type: 3}
+  - {fileID: -7359591451815106958, guid: 60763e1a5be511e4ba2f24195950a539, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

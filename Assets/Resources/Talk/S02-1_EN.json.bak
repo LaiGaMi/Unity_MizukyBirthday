@@ -1,0 +1,522 @@
+{
+  "dialogues": [
+  
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "The Surprise \"Sekai\""
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+	  "sound": "walk",
+      "name": "",
+      "talk": "Along the way, Mizuki encountered many surprises that had gone out of control."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "That's another one fixed..."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Yeah!"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "I still don't really understand what's going on in this world..."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "But at least, I feel like I'm getting better and better at using the power of wishes~"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "That's because you've received responses to those wishes."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Responses... to wishes?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "Mm."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "Whenever someone truly wishes for something to happen, that wish leaves behind a certain power."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "And little by little, you're recovering that power."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "I see..."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "So if I keep going, I'll definitely find everyone, right?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "...I think so."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "You think so?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "I don't know what exactly has happened to this world, either."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "All I can do is tell you what I know."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "It's okay~"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "At least I'm not alone anymore."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "...Yeah."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "I'm glad I could help you, Mizuki."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Hehe, then let's keep moving!"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+	  "sound": "walk",
+      "name": "Mizuki",
+      "talk": "Wait..."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Did you hear something?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "...A sound?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "It sounds like... a person's voice."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "...!"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "Up ahead."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "...Could it be..."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+	  "sound": "run",
+      "name": "Mizuki",
+      "talk": "Mafuyu!?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mfy_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mafuyu",
+      "talk": "...Mizuki?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Mafuyu!"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Are you okay!? Are you hurt?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mafuyu",
+      "talk": "...No."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Thank goodness..."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "I thought something had happened to you."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mafuyu",
+      "talk": "...I don't know what happened, either."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mafuyu",
+      "talk": "After I woke up, I was already here."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mafuyu",
+      "talk": "Then... some strange things came toward me."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Strange things?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mafuyu",
+      "talk": "Yeah..."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mafuyu",
+      "talk": "They looked a lot like the Vocaloids."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mafuyu",
+      "talk": "But... they also seemed different."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_b", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Yeah, those are the ones from this world."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "We're in the Surprise \"Sekai\" right now."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "But it's okay now."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "We'll find Kanade and Ena."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mafuyu",
+      "talk": "...Yeah."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mafuyu",
+      "talk": "Mizuki... thank you."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "No need to thank me~"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "We're teammates, after all!"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "...Huh?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_s", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "When did that path appear over there?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mfy_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mafuyu",
+      "talk": "...It wasn't there a moment ago."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Looks like this world has changed again."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "And... the wish over there feels even stronger than the one here."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mafuyu",
+      "talk": "...Will it be dangerous?"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "...I don't know."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "But Kanade and Ena are still over there."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "So... we can only keep moving forward."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mafuyu",
+      "talk": "...I'll go with you."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Yeah!"
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+	  "sound": "walk",
+      "name": "",
+      "talk": "They walked toward the newly appeared path."
+    },
+    {
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "At the other end of the path, an unfamiliar landscape awaited them..."
+    }
+	
+  ]
+}

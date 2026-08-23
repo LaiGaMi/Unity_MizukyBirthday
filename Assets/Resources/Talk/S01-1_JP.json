@@ -1,0 +1,265 @@
+{
+  "dialogues": [
+  
+    {
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "（AI翻訳を使用しています。誤りが含まれる場合があります。）"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "誰もいない「セカイ」"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "絵名",
+      "talk": "みんな、今日はお疲れさま！瑞希に最高の誕生日サプライズをするために、今回は絶対に失敗できないからね！"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "ena_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "まふゆ",
+      "talk": "ケーキも準備できたよ。"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "絵名",
+      "talk": "それに飾り付けに、プレゼント、リボン……うん、たぶん何も忘れてない。"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+	  "sound": "walk",
+      "name": "瑞希",
+      "talk": "みんなでこそこそして～、いったい何してるのかな？"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "絵名",
+      "talk": "えっ！？"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "ena_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "knd_n", "focus": true},
+      "name": "奏",
+      "talk": "瑞希……！？"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "mfy_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "knd_n", "focus": true},
+      "name": "まふゆ",
+      "talk": "……"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "やっぱり何か隠してるでしょ？"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "絵名",
+      "talk": "な、何もないって！本当に何もないから！"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "瑞希",
+      "talk": "ほんと～？"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "絵名",
+      "talk": "本当！"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "じゃあ、なんでボクを見た瞬間、三人ともそんなに怪しい顔してるの？"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mfy_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "まふゆ",
+      "talk": "……絵名、慌ててる。"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "mfy_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_a", "focus": true},
+      "name": "絵名",
+      "talk": "まふゆ！言わないでよ！"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "あはは……やっぱり何かあるんだ～"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "knd_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "奏",
+      "talk": "瑞希、今は……こっちに来ないでくれる？"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "ん？"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "knd_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "奏",
+      "talk": "もう少ししたら、私たち……"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "その時――"
+    },
+	{
+      "background": "BG00-2",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+	  "sound": "shine",
+      "name": "",
+      "talk": "奇妙な光が突然、「セカイ」の中央に現れた。"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "……え？"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "絵名",
+      "talk": "あれは何？"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "ena_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "まふゆ",
+      "talk": "何か……光ってるもの？"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "knd_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "奏",
+      "talk": "気をつけて……"
+    },
+	{
+      "background": "BG00-2",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+	  "sound": "shine",
+      "name": "",
+      "talk": "光はますます強くなり、周囲の景色が歪み始める。"
+    },
+	{
+      "background": "BG00-2",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_s", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "待って……この感じ……"
+    },
+	{
+      "background": "BG00-2",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_a", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "絵名",
+      "talk": "瑞希！"
+    },
+	{
+      "background": "BG00-2",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "knd_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "奏",
+      "talk": "みんな、早くそこから離れて……！"
+    },
+	{
+      "background": "BG00-2",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mfy_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "まふゆ",
+      "talk": "……"
+    },
+	{
+      "background": "BG00-2",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "四人の姿が光に飲み込まれていく。"
+    }
+	
+  ]
+}

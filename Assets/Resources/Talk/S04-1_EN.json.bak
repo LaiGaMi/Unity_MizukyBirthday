@@ -1,0 +1,878 @@
+{
+  "dialogues": [
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "The Surprise \"Sekai\""
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "Mysterious Platform"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "......Looks like you won."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "So...... you'll keep your promise, right?"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "Of course."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "I promised you that if you won, I'd let Ena leave."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "v05_hr", "focus": true},
+      "ch02": {"id": "v05_s", "focus": true},
+      "ch03": {"id": "v05_hl", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "So......"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_n", "focus": true},
+      "ch03": {"id": "v05_hr", "focus": true},
+      "name": "Ena",
+      "talk": "......Huh?"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "You can go back."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Ena",
+      "talk": "......Really?"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "Yeah."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "The exit to this world is right behind you."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Ena!"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Thank goodness...... You can finally come back."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "Ena",
+      "talk": "Yeah."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "Ena",
+      "talk": "Thank you, Mizuki."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Hehe, of course!"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "We're partners, after all."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "knd_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Kanade",
+      "talk": "......I'm just glad everyone's okay."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mfy_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mafuyu",
+      "talk": "Yeah."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Yay! Now everyone's here!"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "And Ena made it back safely!"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Ena",
+      "talk": "Wait......"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Ena",
+      "talk": "Why do I feel like there's still something left unfinished?"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Huh?"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "Hehe."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "There is indeed one more thing."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "There's more?"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "Haven't you all been wondering why this \"world\" exists?"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Yeah."
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "Then watch closely."
+    },
+    {
+      "background": "BG00-2",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "sound": "shine",
+      "name": "",
+      "talk": "A dazzling light descends from the sky."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "bgm": "end",
+      "name": "",
+      "talk": "When the light fades, the once-empty platform has completely changed."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "Streamers, balloons, gift boxes, and sparkling decorations instantly fill the entire platform."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "In the center of the platform sits a table with a carefully prepared birthday cake."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "......Huh?"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "This is......"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mafuyu",
+      "talk": "A birthday party."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mafuyu",
+      "talk": "It should be for you."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "knd_n", "focus": true},
+      "name": "Kanade",
+      "talk": "......I see."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "knd_n", "focus": true},
+      "name": "Kanade",
+      "talk": "So that's the meaning of this \"world.\""
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_h", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "......Everyone......"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Ena",
+      "talk": "That's right."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Ena",
+      "talk": "That's why we came here."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "So......"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "You really prepared a birthday surprise for me?"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "Ena",
+      "talk": "I guess so...... Even though this \"world\" was an accident, and none of us knew about it."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "That's right."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Miku!?"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "Happy birthday, Mizuki."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "......"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Thank you......"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_h", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Thank you...... really, everyone."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v03_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "KAITO",
+      "talk": "Alright, alright, don't just stand there talking."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "v03_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v02_n", "focus": true},
+      "name": "MEIKO",
+      "talk": "Today is Mizuki's birthday, after all."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_h", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Yeah!"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v02_n", "focus": true},
+      "name": "MEIKO",
+      "talk": "We spent quite a bit of time preparing this."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v02_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "I didn't notice at all!"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_h", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "I thought everyone was acting kind of weird today......"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "So this was the reason!"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v04_r", "focus": true},
+      "name": "Kagamine Rin",
+      "talk": "Of course!"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v04_l", "focus": true},
+      "name": "Kagamine Len",
+      "talk": "We prepared a super huge surprise!"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v04_r", "focus": true},
+      "name": "Kagamine Rin",
+      "talk": "And there's this, too."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v04_l", "focus": true},
+      "name": "Mizuki",
+      "talk": "What else?"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "The cake, of course."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "ena_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Ena",
+      "talk": "Wait, that cake is—"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "ena_a", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Ena",
+      "talk": "Hey! That's for Mizuki, isn't it!?"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "ena_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "Ena",
+      "talk": "What are you taking it for!?"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_a", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Ena",
+      "talk": "Miku! Put the cake down!"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "I just wanted to help keep it safe......"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_a", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Ena",
+      "talk": "Who keeps a cake safe like that!?"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v04_r", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Kagamine Rin",
+      "talk": "Then let's help, too!"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v04_l", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Kagamine Len",
+      "talk": "Yeah."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v04_r", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Kagamine Rin",
+      "talk": "Let's do this!"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "knd_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Kanade",
+      "talk": "......What are you going to do?"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "knd_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v04_r", "focus": true},
+      "name": "Kagamine Rin",
+      "talk": "We're going to make the cake fly, of course!"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "knd_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v04_l", "focus": true},
+      "name": "Kagamine Len",
+      "talk": "Here we go!"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "knd_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v04_r", "focus": true},
+      "name": "Kanade",
+      "talk": "......Why?"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "knd_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v04_l", "focus": true},
+      "name": "Kagamine Len",
+      "talk": "One, two—"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "knd_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v04_r", "focus": true},
+      "name": "Kagamine Rin",
+      "talk": "Three!"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "Rin and Len use their combined strength to send the entire cake flying straight into the sky."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "knd_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Kanade",
+      "talk": "......The cake flew away."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "knd_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Kanade",
+      "talk": "Is this really okay......?"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "knd_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Hahahaha!"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "knd_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "It's okay to go a little crazy sometimes!"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mafuyu",
+      "talk": "Yeah."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mafuyu",
+      "talk": "Everything today has been so unexpected."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mafuyu",
+      "talk": "So this is just right."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "......Yeah."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Today really...... is the best surprise I've ever received."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_h", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Thank you, everyone."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_h", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "I'll always remember today."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "Ena",
+      "talk": "That's all that matters."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "Ena",
+      "talk": "After all, we went through a lot of trouble to prepare this surprise."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Yeah!"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v05_n", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "Looks like this surprise was a success."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v05_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Yeah!"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v05_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Though things got a little chaotic in the middle......"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v05_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "But I loved it!"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v05_n", "focus": true},
+      "name": "Megurine Luka",
+      "talk": "That's all that matters."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "Mizuki."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Hatsune Miku",
+      "talk": "Happy birthday."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Happy birthday!"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "In this accidentally born world, everyone spent Mizuki's birthday together."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "There was cake, presents, streamers, and a group of companions who would stay by her side no matter what happened."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "And there were also those wondrous figures who existed only in this world."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "This day also became a birthday Mizuki would never forget."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "The surprising \"world\" fulfilled everyone's wish."
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "And this birthday surprise finally came to an end."
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "dialogues": [
+  
+	{
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "瑞希の願いの力を使って、サプライズの「セカイ」を修復しよう！"
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "th_02", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "画面をタッチすると、上、下、左、右に移動できます。"
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "th_01", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "瑞希の願いの力は自動的に発動します。"
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "th_01", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "ターゲットを狙って、願いの力でバーチャル・シンガーたちを修復しよう。"
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "v01_n", "focus": false},
+      "ch02": {"id": "000", "focus": false},
+      "ch03": {"id": "000", "focus": false},
+      "name": "",
+      "talk": "同時に、さまざまなバーチャル・シンガーたちのサプライズにも気をつけよう……"
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "v02_n", "focus": false},
+      "ch02": {"id": "000", "focus": false},
+      "ch03": {"id": "000", "focus": false},
+      "name": "",
+      "talk": "例えば、あるバーチャル・シンガーはマイクを投げてくるかも……"
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "v03_s", "focus": false},
+      "ch02": {"id": "000", "focus": false},
+      "ch03": {"id": "000", "focus": false},
+      "name": "",
+      "talk": "あるバーチャル・シンガーは衝撃波を放ってくる……"
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "v04_r", "focus": false},
+      "ch02": {"id": "000", "focus": false},
+      "ch03": {"id": "000", "focus": false},
+      "name": "",
+      "talk": "あるバーチャル・シンガーは突進してくるかも……"
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "v05_s", "focus": false},
+      "ch02": {"id": "000", "focus": false},
+      "ch03": {"id": "000", "focus": false},
+      "name": "",
+      "talk": "……とにかく、気をつけて進もう。"
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": false},
+      "ch02": {"id": "000", "focus": false},
+      "ch03": {"id": "000", "focus": false},
+      "name": "",
+      "talk": "一定数のバーチャル・シンガーを修復すると……"
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "th_03", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "願いの力が瑞希のもとに集まり、新たな能力へと変化します。"
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "th_03", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "それぞれの能力は3回まで強化できます。好きな能力を選んで強化しよう！"
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "th_04", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "これらの能力が、瑞希の仲間を救う旅をよりスムーズにしてくれます。"
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "以上で、説明は終了です。"
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "「セカイ」の住人よ、旅の無事を祈る！"
+    }
+	
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "dialogues": [
+  
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "The Surprise \"Sekai\""
+    },
+	{
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "Unknown Street"
+    },
+	{
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "After making their way through the chaotic streets, Mizuki and Mafuyu finally found Kanade."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "v02_n", "focus": true},
+      "ch02": {"id": "v04_r", "focus": true},
+      "ch03": {"id": "v03_s", "focus": true},
+      "name": "",
+      "talk": "However, the out-of-control surprises continued to pour in from every direction."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "sound": "run",
+      "name": "",
+      "talk": "Amidst the chaos, Mizuki broke through the crowd and headed toward Kanade."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_s", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Kanade! Grab my hand!"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "knd_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Kanade",
+      "talk": "......Mizuki?"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "I'll get you out of here!"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "knd_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Kanade",
+      "talk": "......Okay."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "sound": "run",
+      "name": "",
+      "talk": "Mizuki grabbed Kanade's hand, and the two of them dashed out of the chaotic crowd of surprises."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_h", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+	  "bgm": "003",
+      "name": "Mizuki",
+      "talk": "Phew......finally......"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Kanade, are you okay?"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "knd_n", "focus": true},
+      "name": "Kanade",
+      "talk": "......Yeah."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "knd_n", "focus": true},
+      "name": "Kanade",
+      "talk": "It's just......I still don't really understand what this place is."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "knd_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "It's okay! At least you're safe now."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "knd_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "And Mafuyu is waiting for us over there, too."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "knd_n", "focus": true},
+      "name": "Kanade",
+      "talk": "......You found Mafuyu, too?"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "knd_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Yeah! I already got her out."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "knd_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Now all that's left is Ena."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "knd_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Kanade",
+      "talk": "......Ena."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Yeah."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_h", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "We'll definitely find her."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "......Wait."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Is there something over there?"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "knd_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Kanade",
+      "talk": "......A road?"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Another one has appeared......"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_h", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Looks like this sekai still doesn't intend to let us stop."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "knd_n", "focus": true},
+      "name": "Kanade",
+      "talk": "......Then let's keep going."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "knd_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Yeah!"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "knd_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Let's go rescue Ena together!"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "sound": "walk",
+      "name": "",
+      "talk": "Mizuki, Kanade, and Mafuyu headed down the newly appeared road."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "As they gradually moved farther away from the streets, the scenery around them began to change once again."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "At the end of the road, something seemed to lead to a completely different place."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "And there, the final person they were searching for was waiting."
+    }
+	
+  ]
+}

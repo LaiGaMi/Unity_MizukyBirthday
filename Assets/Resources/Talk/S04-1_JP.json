@@ -1,0 +1,880 @@
+{
+  "dialogues": [
+  
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "サプライズの「セカイ」"
+    },
+	{
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "謎のプラットフォーム"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "巡音ルカ",
+      "talk": "……どうやら、あなたの勝ちみたいね。"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "じゃあ……約束、守ってくれるよね？"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "巡音ルカ",
+      "talk": "もちろん。"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "巡音ルカ",
+      "talk": "あなたが勝ったら、絵名を帰してあげるって約束したもの。"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "v05_hr", "focus": true},
+      "ch02": {"id": "v05_s", "focus": true},
+      "ch03": {"id": "v05_hl", "focus": true},
+      "name": "巡音ルカ",
+      "talk": "だから……"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_n", "focus": true},
+      "ch03": {"id": "v05_hr", "focus": true},
+      "name": "絵名",
+      "talk": "……え？"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "巡音ルカ",
+      "talk": "帰っていいわよ。"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "絵名",
+      "talk": "……本当に？"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "巡音ルカ",
+      "talk": "うん。"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "巡音ルカ",
+      "talk": "このセカイの出口は、あなたたちの後ろにあるわ。"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "瑞希",
+      "talk": "絵名！"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "瑞希",
+      "talk": "よかった……やっと帰ってこられるんだね。"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "絵名",
+      "talk": "うん。"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "絵名",
+      "talk": "ありがとう、瑞希。"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "瑞希",
+      "talk": "えへへ、当たり前じゃん？"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "瑞希",
+      "talk": "ボクたちは仲間なんだから。"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "knd_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "奏",
+      "talk": "……みんな無事でよかった。"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mfy_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "まふゆ",
+      "talk": "うん。"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "よかった！これでみんな揃ったね！"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "絵名も無事に帰ってこられた！"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "絵名",
+      "talk": "ちょっと待って……"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "絵名",
+      "talk": "どうしてか、まだ何か終わってないような気がするんだけど？"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "瑞希",
+      "talk": "え？"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "巡音ルカ",
+      "talk": "ふふ。"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "巡音ルカ",
+      "talk": "確かに、あとひとつあるわ。"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "まだあるの？"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "巡音ルカ",
+      "talk": "あなたたち、ずっと気になっていたんじゃない？　どうしてこの「セカイ」が存在するのか。"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "うん。"
+    },
+    {
+      "background": "BG05",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v05_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "巡音ルカ",
+      "talk": "じゃあ、よく見ていて。"
+    },
+    {
+      "background": "BG00-2",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+	  "sound": "shine",
+      "name": "",
+      "talk": "まばゆい光が空から降り注ぐ。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+	  "bgm": "end",
+      "name": "",
+      "talk": "光が消えると、何もなかったプラットフォームはすっかり姿を変えていた。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "紙吹雪、風船、プレゼントボックス、そしてきらめく飾りつけが、瞬く間にプラットフォームいっぱいに広がっていた。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "プラットフォームの中央には、心を込めて用意された誕生日ケーキのテーブルまで置かれている。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "……え？"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "これは……"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "まふゆ",
+      "talk": "誕生日パーティー。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "まふゆ",
+      "talk": "たぶん、瑞希のために用意されたんだと思う。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "knd_n", "focus": true},
+      "name": "奏",
+      "talk": "……そういうことだったんだ。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "knd_n", "focus": true},
+      "name": "奏",
+      "talk": "これが、この「セカイ」の意味なんだね。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_h", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "……みんな……"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "絵名",
+      "talk": "そういうこと。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "絵名",
+      "talk": "私たちはそのためにここへ来たんだよ。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "瑞希",
+      "talk": "じゃあ……"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "瑞希",
+      "talk": "本当にみんなで誕生日サプライズを用意してくれたの？"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "絵名",
+      "talk": "まあね……この「セカイ」ができたのは偶然だったし、私たちも知らなかったけど。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "そうだよ。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "瑞希",
+      "talk": "ミク！？"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "初音ミク",
+      "talk": "誕生日おめでとう、瑞希。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "瑞希",
+      "talk": "……"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "瑞希",
+      "talk": "ありがとう……"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_h", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "本当に……みんな、ありがとう。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v03_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "KAITO",
+      "talk": "ほらほら、立ったまま話してないで。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "v03_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v02_n", "focus": true},
+      "name": "MEIKO",
+      "talk": "今日は瑞希の誕生日なんだから。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_h", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "うん！"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v02_n", "focus": true},
+      "name": "MEIKO",
+      "talk": "私たち、かなり時間をかけて準備したんだから。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v02_n", "focus": true},
+      "name": "瑞希",
+      "talk": "全然気づかなかった！"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_h", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "今日はみんな、なんだか変だなって思ってたんだけど……"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "全部これのためだったんだ！"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v04_r", "focus": true},
+      "name": "鏡音リン",
+      "talk": "もちろん！"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v04_l", "focus": true},
+      "name": "鏡音レン",
+      "talk": "ものすごく大きなサプライズを用意したんだ！"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v04_r", "focus": true},
+      "name": "鏡音リン",
+      "talk": "それに、これもあるよ。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v04_l", "focus": true},
+      "name": "瑞希",
+      "talk": "まだ何かあるの？"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "もちろん、ケーキだよ。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "ena_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "絵名",
+      "talk": "ちょっと待って、そのケーキは――"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "ena_a", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "絵名",
+      "talk": "ちょっと！　それ瑞希のためのものでしょ！？"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "ena_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v01_n", "focus": true},
+      "name": "絵名",
+      "talk": "なんで持っていくの！？"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_a", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "絵名",
+      "talk": "ミク！　ケーキを置いて！"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "ちょっと預かっておこうと思って……"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_a", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "絵名",
+      "talk": "そんなケーキの預かり方がある！？"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v04_r", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "鏡音リン",
+      "talk": "じゃあ、私たちも手伝うよ！"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v04_l", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "鏡音レン",
+      "talk": "うん。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v04_r", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "鏡音リン",
+      "talk": "いくよ！"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "knd_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "奏",
+      "talk": "……何をするの？"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "knd_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v04_r", "focus": true},
+      "name": "鏡音リン",
+      "talk": "もちろん、ケーキを飛ばすの！"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "knd_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v04_l", "focus": true},
+      "name": "鏡音レン",
+      "talk": "いくよ！"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "knd_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v04_r", "focus": true},
+      "name": "奏",
+      "talk": "……どうして？"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "knd_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v04_l", "focus": true},
+      "name": "鏡音レン",
+      "talk": "いーち、にーい――"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "knd_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v04_r", "focus": true},
+      "name": "鏡音リン",
+      "talk": "さーん！"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "リンとレンは力を合わせてケーキの乗った皿を巻き上げ、そのまま空へ飛ばしてしまった。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "knd_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "奏",
+      "talk": "……ケーキが飛んでいった。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "knd_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "奏",
+      "talk": "これ、本当に大丈夫なの……？"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "knd_n", "focus": true},
+      "name": "瑞希",
+      "talk": "あはははは！"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "knd_n", "focus": true},
+      "name": "瑞希",
+      "talk": "たまにはちょっとくらいハチャメチャでもいいんじゃない？"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "まふゆ",
+      "talk": "うん。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "まふゆ",
+      "talk": "今日は何もかもが予想外だったから。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "まふゆ",
+      "talk": "だから、これでいいと思う。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "瑞希",
+      "talk": "……うん。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "今日は本当に……今までで最高のサプライズだよ。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_h", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "みんな、ありがとう。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_h", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "今日のこと、ずっと覚えてるよ。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "絵名",
+      "talk": "それならよかった。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "絵名",
+      "talk": "私たち、かなり頑張ってこのサプライズを準備したんだから。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "瑞希",
+      "talk": "うん！"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v05_n", "focus": true},
+      "name": "巡音ルカ",
+      "talk": "どうやら、このサプライズは成功したみたいね。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v05_n", "focus": true},
+      "name": "瑞希",
+      "talk": "うん！"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v05_n", "focus": true},
+      "name": "瑞希",
+      "talk": "途中でちょっとだけ混乱したけど……"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v05_n", "focus": true},
+      "name": "瑞希",
+      "talk": "でも、すっごく気に入った！"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "v05_n", "focus": true},
+      "name": "巡音ルカ",
+      "talk": "それなら十分ね。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "瑞希。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v01_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "初音ミク",
+      "talk": "誕生日おめでとう。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "瑞希",
+      "talk": "誕生日おめでとう！"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "こうして偶然生まれたセカイで、みんなは瑞希の誕生日を一緒に過ごした。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "ケーキも、プレゼントも、紙吹雪も。そして、何があってもそばにいてくれる仲間たちもいた。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "そして、このセカイにしか存在しない不思議な存在たちも。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "この日は、瑞希が決して忘れることのない誕生日になった。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "サプライズの「セカイ」は、みんなの願いを叶えてくれた。"
+    },
+    {
+      "background": "BG06",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "そして、この誕生日サプライズも、ついに幕を閉じた。"
+    }
+	
+  ]
+}

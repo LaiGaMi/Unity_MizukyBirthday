@@ -1,0 +1,126 @@
+{
+  "dialogues": [
+  
+	{
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "Help Mizuki use the power of her wish to repair the Surprise \"World\"!"
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "th_02", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "Touch the screen to move up, down, left, and right."
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "th_01", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "Mizuki's wish power activates automatically."
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "th_01", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "Aim at the targets and use your wish to repair the Vocaloids."
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "v01_n", "focus": false},
+      "ch02": {"id": "000", "focus": false},
+      "ch03": {"id": "000", "focus": false},
+      "name": "",
+      "talk": "At the same time, watch out for the various Vocaloids' surprises..."
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "v02_n", "focus": false},
+      "ch02": {"id": "000", "focus": false},
+      "ch03": {"id": "000", "focus": false},
+      "name": "",
+      "talk": "For example, one Vocaloid might throw a microphone..."
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "v03_s", "focus": false},
+      "ch02": {"id": "000", "focus": false},
+      "ch03": {"id": "000", "focus": false},
+      "name": "",
+      "talk": "Another Vocaloid might unleash a shockwave..."
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "v04_r", "focus": false},
+      "ch02": {"id": "000", "focus": false},
+      "ch03": {"id": "000", "focus": false},
+      "name": "",
+      "talk": "Another Vocaloid might suddenly charge at you..."
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "v05_s", "focus": false},
+      "ch02": {"id": "000", "focus": false},
+      "ch03": {"id": "000", "focus": false},
+      "name": "",
+      "talk": "...In short, proceed with caution."
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": false},
+      "ch02": {"id": "000", "focus": false},
+      "ch03": {"id": "000", "focus": false},
+      "name": "",
+      "talk": "After repairing a certain number of Vocaloids..."
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "th_03", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "The power of their wishes will gather around Mizuki and transform into new abilities."
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "th_03", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "Each ability can be upgraded three times. Choose your favorite abilities and strengthen them!"
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "th_04", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "These abilities will help Mizuki's journey to save her friends go more smoothly."
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "That's all for the tutorial."
+    },
+	{
+      "background": "BG02",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "May your journey be smooth, resident of the \"World\"!"
+    }
+	
+  ]
+}

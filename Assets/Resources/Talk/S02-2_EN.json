@@ -1,0 +1,446 @@
+{
+  "dialogues": [
+  
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "The Surprise \"Sekai\""
+    },
+	{
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "Unknown Street"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+	  "sound": "walk",
+      "name": "Mizuki",
+      "talk": "……Where is this……"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "A street?"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mafuyu",
+      "talk": "But…… it looks like it's been badly damaged."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "mzk_o", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Yeah……"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "mzk_b", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "And the wishes here…… feel so chaotic."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "mzk_b", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mafuyu",
+      "talk": "……Something's coming."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_s", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Huh?"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "v02_n", "focus": false},
+      "ch02": {"id": "v01_n", "focus": false},
+      "ch03": {"id": "v03_s", "focus": false},
+      "sound": "run",
+      "name": "",
+      "talk": "The sound of numerous footsteps echoes from afar."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_s", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Again!?"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_s", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "There are way too many this time!"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "mzk_s", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mafuyu",
+      "talk": "……They're here."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_b", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Looks like…… they're all out-of-control surprises."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Wait……"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Is that……"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v04_r", "focus": false},
+      "ch03": {"id": "000", "focus": true},
+      "name": "???",
+      "talk": "…………"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v04_l", "focus": false},
+      "ch03": {"id": "000", "focus": true},
+      "name": "???",
+      "talk": "…………"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "……?"
+    },
+	{
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mfy_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mafuyu",
+      "talk": "……It's Rin and Len."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mfy_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mafuyu",
+      "talk": "……But the two of them……"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v04_r", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Kagamine Rin",
+      "talk": "……Someone……"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "v04_l", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Kagamine Len",
+      "talk": "……Please help us……"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_s", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Their hair is tangled together……?"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mfy_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mafuyu",
+      "talk": "And…… they're spinning around constantly."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_s", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "What on earth has this sekai done to them!?"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mfy_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mafuyu",
+      "talk": "……Mizuki."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mfy_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mafuyu",
+      "talk": "Behind you……"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Behind me?"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "v02_n", "focus": false},
+      "ch02": {"id": "v04_l", "focus": true},
+      "ch03": {"id": "v03_s", "focus": false},
+	  "sound": "walk",
+	  "bgm": "004",
+      "name": "",
+      "talk": "More figures appear from both sides of the street."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "v02_n", "focus": true},
+      "ch02": {"id": "v04_r", "focus": true},
+      "ch03": {"id": "v03_s", "focus": true},
+	  "sound": "walk",
+      "name": "",
+      "talk": "They don't say a word, simply continuing to close in."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_s", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "There are way too many……!"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mfy_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mafuyu",
+      "talk": "……We're surrounded."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+	  "sound": "run",
+      "name": "Mizuki",
+      "talk": "Let's break through!"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "As long as we can find a way through—"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_s", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "……!"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Over there……!"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mfy_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mafuyu",
+      "talk": "……What is it?"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "I see Kanade!"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mfy_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mafuyu",
+      "talk": "……Kanade?"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "She's right in the middle of them!"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_b", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "They must have brought Kanade here too!"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mfy_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mafuyu",
+      "talk": "But…… there are too many of them."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "It's okay."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "I've already rescued you, Mafuyu."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_h", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "So this time…… we can do it too."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Mafuyu, stay here."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "I'll bring Kanade back!"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mfy_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mafuyu",
+      "talk": "……Mizuki."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mfy_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mafuyu",
+      "talk": "Be careful."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_h", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Yeah!"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Kanade, I'm coming!"
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+	  "sound": "run",
+      "name": "",
+      "talk": "Mizuki runs toward Kanade, who is surrounded."
+    },
+    {
+      "background": "BG04",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "sound": "run",
+      "name": "",
+      "talk": "The out-of-control surprises turn around at the same time."
+    }
+	
+  ]
+}

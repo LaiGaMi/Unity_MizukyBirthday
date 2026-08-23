@@ -1,0 +1,265 @@
+{
+  "dialogues": [
+  
+    {
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "(Translated by AI; may contain errors.)"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "The Empty \"Sekai\""
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Ena",
+      "talk": "Great work today, everyone! We absolutely can't fail this time if we're going to give Mizuki the best birthday surprise!"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "ena_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mafuyu",
+      "talk": "The cake is ready, too."
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Ena",
+      "talk": "And the decorations, presents, ribbons... Hmm, I don't think we've forgotten anything."
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+	  "sound": "walk",
+      "name": "Mizuki",
+      "talk": "You three are being so sneaky~ What are you up to?"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Ena",
+      "talk": "Huh!?"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "ena_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "knd_n", "focus": true},
+      "name": "Kanade",
+      "talk": "Mizuki...!?"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "mfy_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "knd_n", "focus": true},
+      "name": "Mafuyu",
+      "talk": "..."
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "You really are hiding something from me, aren't you?"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "mzk_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "Ena",
+      "talk": "N-No! Nothing at all!"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "Mizuki",
+      "talk": "Really~?"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "mzk_h", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_n", "focus": true},
+      "name": "Ena",
+      "talk": "Really!"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Then why do you three all look so suspicious after seeing me?"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mfy_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mafuyu",
+      "talk": "...Ena's panicking."
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "mfy_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "ena_a", "focus": true},
+      "name": "Ena",
+      "talk": "Mafuyu! Don't say that out loud!"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Ahaha... Looks like there really is something~"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "knd_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Kanade",
+      "talk": "Mizuki, could you... maybe not come over here just yet?"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_o", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Hmm?"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "knd_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Kanade",
+      "talk": "In just a little while, we'll..."
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "Just then—"
+    },
+	{
+      "background": "BG00-2",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+	  "sound": "shine",
+      "name": "",
+      "talk": "A strange light suddenly appeared in the center of the \"Sekai.\""
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "...Huh?"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Ena",
+      "talk": "What's that?"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "ena_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Mafuyu",
+      "talk": "Something... that's glowing?"
+    },
+	{
+      "background": "BG01",
+      "ch01": {"id": "knd_n", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "mfy_n", "focus": true},
+      "name": "Kanade",
+      "talk": "Be careful..."
+    },
+	{
+      "background": "BG00-2",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+	  "sound": "shine",
+      "name": "",
+      "talk": "The light grew brighter and brighter, and the scenery around them began to distort."
+    },
+	{
+      "background": "BG00-2",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mzk_s", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mizuki",
+      "talk": "Wait... This feeling..."
+    },
+	{
+      "background": "BG00-2",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "ena_a", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Ena",
+      "talk": "Mizuki!"
+    },
+	{
+      "background": "BG00-2",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "knd_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Kanade",
+      "talk": "Everyone, get away from there...!"
+    },
+	{
+      "background": "BG00-2",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "mfy_n", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "Mafuyu",
+      "talk": "..."
+    },
+	{
+      "background": "BG00-2",
+      "ch01": {"id": "000", "focus": true},
+      "ch02": {"id": "000", "focus": true},
+      "ch03": {"id": "000", "focus": true},
+      "name": "",
+      "talk": "The four of them were swallowed by the light."
+    }
+	
+  ]
+}

@@ -4506,7 +4506,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.5, y: -14.33}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 160, y: 74.07}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &764863621
@@ -4542,7 +4542,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1.5
-  m_Text: "\u6C7A\u5B9A\n"
+  m_Text: "\u6C7A\u5B9A"
 --- !u!222 &764863622
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -4868,6 +4868,7 @@ MonoBehaviour:
   spawnInterval: 1
   objectToEnable: {fileID: 1734259610}
   progressBar: {fileID: 1837897664}
+  levelManager: {fileID: 0}
 --- !u!4 &835131304
 Transform:
   m_ObjectHideFlags: 0
@@ -6441,85 +6442,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1020806234}
   m_CullTransparentMesh: 1
---- !u!1 &1025789892
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1025789893}
-  - component: {fileID: 1025789895}
-  - component: {fileID: 1025789894}
-  m_Layer: 5
-  m_Name: TX (1)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &1025789893
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1025789892}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1279283416}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.5, y: -14.33}
-  m_SizeDelta: {x: 160, y: 74.07}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1025789894
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1025789892}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Material: {fileID: 0}
-  m_Color: {r: 0.26666668, g: 0.2627451, b: 0.41176474, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: b29982ba77994774b96e5152faca91c5, type: 3}
-    m_FontSize: 16
-    m_FontStyle: 1
-    m_BestFit: 0
-    m_MinSize: 1
-    m_MaxSize: 40
-    m_Alignment: 4
-    m_AlignByGeometry: 0
-    m_RichText: 1
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 0
-    m_LineSpacing: 1.5
-  m_Text: "\u6C7A\u5B9A\n"
---- !u!222 &1025789895
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1025789892}
-  m_CullTransparentMesh: 1
 --- !u!1 &1026060288
 GameObject:
   m_ObjectHideFlags: 0
@@ -7843,6 +7765,112 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1144478261}
   m_CullTransparentMesh: 1
+--- !u!1 &1206693486
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1206693490}
+  - component: {fileID: 1206693489}
+  - component: {fileID: 1206693488}
+  - component: {fileID: 1206693487}
+  m_Layer: 0
+  m_Name: SettingLang
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1206693487
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1206693486}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9582ea096b63cf04da4abe47ced3064f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  useText: 1
+  text: {fileID: 764863621}
+  texts:
+  - "\u78BA\u5B9A"
+  - OK
+  - "\u6C7A\u5B9A"
+  useImage: 0
+  image: {fileID: 0}
+  images:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+--- !u!114 &1206693488
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1206693486}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9582ea096b63cf04da4abe47ced3064f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  useText: 1
+  text: {fileID: 36087578}
+  texts:
+  - "\u97F3\u6548\u8A2D\u5B9A"
+  - Sound Effects Settings
+  - "\u52B9\u679C\u97F3\u8A2D\u5B9A"
+  useImage: 0
+  image: {fileID: 0}
+  images:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+--- !u!114 &1206693489
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1206693486}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9582ea096b63cf04da4abe47ced3064f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  useText: 1
+  text: {fileID: 431298842}
+  texts:
+  - "\u97F3\u6A02\u8A2D\u5B9A"
+  - Music Settings
+  - "\u97F3\u697D\u8A2D\u5B9A"
+  useImage: 0
+  image: {fileID: 0}
+  images:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+--- !u!4 &1206693490
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1206693486}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 952.31836, y: 506.00146, z: 4.6885834}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1208119558
 GameObject:
   m_ObjectHideFlags: 0
@@ -8493,7 +8521,6 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 764863620}
-  - {fileID: 1025789893}
   m_Father: {fileID: 1657395077}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -9994,6 +10021,147 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   isMusic: 0
+--- !u!1 &1522692339
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1522692341}
+  - component: {fileID: 1522692340}
+  m_Layer: 0
+  m_Name: Level JP
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1522692340
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1522692339}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7a938bce1af3c64b81c1e9a6d28729c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  isOriginal: 0
+  languageType: 2
+  englishLevel: {fileID: 0}
+  japaneseLevel: {fileID: 0}
+  expRequired: 05000000370000006e000000d200000036010000f9010000a8020000a0860100a0860100a0860100a0860100
+  skills:
+  - skillID: att01
+    icon: {fileID: -6955944311479669981, guid: 9be6bf313b323bd41b9f0117c98d2ada, type: 3}
+    levels:
+    - skillName: "\u5E78\u798F\u7684\u5FC3\u9858 Lv.1"
+      description: "\u6BCF1\u79D2\n\u5411\u524D\u65B9\u767C\u5C04\u8774\u8776\u7D50"
+    - skillName: "\u5E78\u305B\u306E\u9858\u3044 Lv.1"
+      description: "1\u79D2\u3054\u3068\u306B\r\n\u524D\u65B9\u3078\u30EA\u30DC\u30F3\u3092\u767A\u5C04"
+    - skillName: "\u5E78\u305B\u306E\u9858\u3044 Lv.2"
+      description: "1\u79D2\u3054\u3068\u306B\r\n\u524D\u65B9\u3078\u30EA\u30DC\u30F3\u30923\u500B\u767A\u5C04"
+    - skillName: "\u5E78\u305B\u306E\u9858\u3044 Lv.3"
+      description: "1\u79D2\u3054\u3068\u306B\r\n4\u65B9\u5411\u3078\u30EA\u30DC\u30F3\u30923\u500B\u767A\u5C04\r\n\u30EA\u30DC\u30F3\u304C\u8CAB\u901A"
+  - skillID: att02
+    icon: {fileID: 8590897716172291304, guid: 4fbfb37013d67df4a84c1b556a4fad2b, type: 3}
+    levels:
+    - skillName: "\u96B1\u8005\u7684\u5FC3\u9858 Lv.1"
+      description: "\u6BCF5\u79D2\n\u751F\u62101\u5F35\u5854\u7F85\u724C\u9632\u79A6\n\u4E0A\u9650\u70BA1"
+    - skillName: "\u96A0\u8005\u306E\u9858\u3044 Lv.1"
+      description: "5\u79D2\u3054\u3068\u306B\r\n\u30BF\u30ED\u30C3\u30C8\u30921\u679A\u751F\u6210\r\n\u6700\u59271\u679A"
+    - skillName: "\u96A0\u8005\u306E\u9858\u3044 Lv.2"
+      description: "5\u79D2\u3054\u3068\u306B\r\n\u30BF\u30ED\u30C3\u30C8\u30921\u679A\u751F\u6210\r\n\u6700\u59273\u679A"
+    - skillName: "\u96A0\u8005\u306E\u9858\u3044 Lv.3"
+      description: "5\u79D2\u3054\u3068\u306B\r\n\u30BF\u30ED\u30C3\u30C8\u30921\u679A\u751F\u6210\r\n\u6700\u59275\u679A\r\n\u6E80\u30BF\u30F3\u6642\u3001\u653B\u6483\u529BUP"
+  - skillID: att03
+    icon: {fileID: -835551269821113185, guid: f2b42ba73499c96499c882e6d0d3ff7d, type: 3}
+    levels:
+    - skillName: "\u52C7\u6C23\u7684\u5FC3\u9858 Lv.1"
+      description: "\u4FEE\u5FA9\u9A5A\u559C\u6642\n10%\u6389\u843D\u5316\u599D\u54C1\n\u63A5\u89F8\u5F8C\u96A8\u6A5F\u63D0\u5347\u80FD\u529B"
+    - skillName: "\u52C7\u6C17\u306E\u9858\u3044 Lv.1"
+      description: "\u30B5\u30D7\u30E9\u30A4\u30BA\u4FEE\u5FA9\u6642\r\n5%\u3067\u30B3\u30B9\u30E1\u3092\u30C9\u30ED\u30C3\u30D7\r\n\u63A5\u89E6\u3067HP\u56DE\u5FA9"
+    - skillName: "\u52C7\u6C17\u306E\u9858\u3044 Lv.2"
+      description: "\u30B5\u30D7\u30E9\u30A4\u30BA\u4FEE\u5FA9\u6642\r\n5%\u3067\u30B3\u30B9\u30E1\u3092\u30C9\u30ED\u30C3\u30D7\r\n\u63A5\u89E6\u3067HP\u56DE\u5FA9\r\n\u56DE\u5FA9\u52B9\u679CUP"
+    - skillName: "\u52C7\u6C17\u306E\u9858\u3044 Lv.3"
+      description: "\u30B5\u30D7\u30E9\u30A4\u30BA\u4FEE\u5FA9\u6642\r\n10%\u3067\u30B3\u30B9\u30E1\u3092\u30C9\u30ED\u30C3\u30D7\r\n\u63A5\u89E6\u3067HP\u56DE\u5FA9\r\n\u56DE\u5FA9\u52B9\u679CUP"
+  - skillID: att04
+    icon: {fileID: 5097077675332045752, guid: 39a6cdf68be324d40974ff452cde53b8, type: 3}
+    levels:
+    - skillName: "\u9003\u8D70\u7684\u5FC3\u9858 Lv.1"
+      description: "\u4F7F\u7528\u96E8\u5098\u570D\u7E5E\u81EA\u8EAB\n\u96E8\u5098\u6578\u70BA1"
+    - skillName: "\u9003\u8D70\u306E\u9858\u3044 Lv.1"
+      description: "\u5098\u304C\u81EA\u8EAB\u3092\u56F2\u3080\r\n\u5098\uFF1A1\u672C\r\n\u901F\u5EA6UP"
+    - skillName: "\u9003\u8D70\u306E\u9858\u3044 Lv.2"
+      description: "\u5098\u304C\u81EA\u8EAB\u3092\u56F2\u3080\r\n\u5098\uFF1A2\u672C\r\n\u901F\u5EA6UP"
+    - skillName: "\u9003\u8D70\u306E\u9858\u3044 Lv.3"
+      description: "\u5098\u304C\u81EA\u8EAB\u3092\u56F2\u3080\r\n\u5098\uFF1A4\u672C\r\n\u5C0F\u578B\u5BFE\u8C61\u309225%\u3067\u6C17\u7D76\r\n\u901F\u5EA6UP"
+  - skillID: att05
+    icon: {fileID: -1373807407650131042, guid: 982629b2f869ad946b738ab9e5d6cae3, type: 3}
+    levels:
+    - skillName: "\u834A\u68D8\u7684\u5FC3\u9858 Lv.1"
+      description: "\u6BCF2\u79D2\u81EA\u52D5\u9396\u5B9A\n\u4F7F\u7528\u834A\u68D8\u5305\u8986\u76EE\u6A19"
+    - skillName: "\u8328\u306E\u9858\u3044 Lv.1"
+      description: "3\u79D2\u3054\u3068\u306B\u81EA\u52D5\u30ED\u30C3\u30AF\r\n\u8328\u3067\u5BFE\u8C61\u3092\u5305\u3080"
+    - skillName: "\u8328\u306E\u9858\u3044 Lv.2"
+      description: "3\u79D2\u3054\u3068\u306B\u81EA\u52D5\u30ED\u30C3\u30AF\r\n\u8328\u30672\u4F53\u3092\u5305\u3080"
+    - skillName: "\u8328\u306E\u9858\u3044 Lv.3"
+      description: "3\u79D2\u3054\u3068\u306B\u81EA\u52D5\u30ED\u30C3\u30AF\r\n\u8328\u30673\u4F53\u3092\u5305\u3080\r\n\u8328\u306E\u7BC4\u56F2UP"
+  - skillID: att06
+    icon: {fileID: -6472785017009975590, guid: 776a9d1da4f2ba641adaf3e3ef693ec5, type: 3}
+    levels:
+    - skillName: "\u672A\u4F86\u7684\u5FC3\u9858 Lv.1"
+      description: "\u6BCF1.5\u79D2\n\u767C\u5C04\u81EA\u52D5\u9396\u5B9A\u4EBA\u5076\u67B6\n\u9644\u52A0\u53CD\u5F481\u6B21"
+    - skillName: "\u672A\u6765\u306E\u9858\u3044 Lv.1"
+      description: "3\u79D2\u3054\u3068\u306B\r\n\u8FFD\u5C3E\u3059\u308B\u4EBA\u5F62\u53F0\u3092\u767A\u5C04\r\n1\u56DE\u8DF3\u306D\u8FD4\u308B"
+    - skillName: "\u672A\u6765\u306E\u9858\u3044 Lv.2"
+      description: "3\u79D2\u3054\u3068\u306B\r\n\u8FFD\u5C3E\u3059\u308B\u4EBA\u5F62\u53F0\u30922\u500B\u767A\u5C04\r\n3\u56DE\u8DF3\u306D\u8FD4\u308B"
+    - skillName: "\u672A\u6765\u306E\u9858\u3044 Lv.3"
+      description: "3\u79D2\u3054\u3068\u306B\r\n\u8FFD\u5C3E\u3059\u308B\u4EBA\u5F62\u53F0\u30923\u500B\u767A\u5C04\r\n5\u56DE\u8DF3\u306D\u8FD4\u308B"
+  - skillID: att07
+    icon: {fileID: 329252027008977923, guid: 8f94f9f305888a74b9160201db31c113, type: 3}
+    levels:
+    - skillName: "\u5922\u60F3\u7684\u5FC3\u9858 Lv.1"
+      description: "\u6BCF5\u79D2\u81EA\u52D5\u9396\u5B9A\n\u53EC\u559A\u5149\u8292\u7167\u8000\n\u9644\u52A0\u7DE9\u901F"
+    - skillName: "\u5922\u306E\u9858\u3044 Lv.1"
+      description: "4\u79D2\u3054\u3068\u306B\u81EA\u52D5\u30ED\u30C3\u30AF\r\n\u5149\u3092\u53EC\u559A\r\n\u6E1B\u901F\u4ED8\u4E0E"
+    - skillName: "\u5922\u306E\u9858\u3044 Lv.2"
+      description: "4\u79D2\u3054\u3068\u306B\u81EA\u52D5\u30ED\u30C3\u30AF\r\n\u5927\u578B\u306E\u5149\u3092\u53EC\u559A\r\n\u6E1B\u901F\u4ED8\u4E0E"
+    - skillName: "\u5922\u306E\u9858\u3044 Lv.3"
+      description: "4\u79D2\u3054\u3068\u306B\u81EA\u52D5\u30ED\u30C3\u30AF\r\n\u5927\u578B\u306E\u5149\u30922\u500B\u53EC\u559A\r\n\u6E1B\u901F\u4ED8\u4E0E"
+  upgradeUI: {fileID: 0}
+  skillUI:
+  - icon: {fileID: 0}
+    skillName: {fileID: 0}
+    description: {fileID: 0}
+    confirmButton: {fileID: 0}
+  - icon: {fileID: 0}
+    skillName: {fileID: 0}
+    description: {fileID: 0}
+    confirmButton: {fileID: 0}
+  - icon: {fileID: 0}
+    skillName: {fileID: 0}
+    description: {fileID: 0}
+    confirmButton: {fileID: 0}
+--- !u!4 &1522692341
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1522692339}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1530284646
 GameObject:
   m_ObjectHideFlags: 0
@@ -12818,6 +12986,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d7a938bce1af3c64b81c1e9a6d28729c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isOriginal: 1
+  languageType: 0
+  englishLevel: {fileID: 2034682592}
+  japaneseLevel: {fileID: 1522692340}
   expRequired: 05000000370000006e000000d200000036010000f9010000a8020000a0860100a0860100a0860100a0860100
   skills:
   - skillID: att01
@@ -13135,6 +13307,237 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2019657122}
   m_CullTransparentMesh: 1
+--- !u!1 &2034682591
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2034682593}
+  - component: {fileID: 2034682592}
+  m_Layer: 0
+  m_Name: Level EN
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2034682592
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2034682591}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7a938bce1af3c64b81c1e9a6d28729c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  isOriginal: 0
+  languageType: 1
+  englishLevel: {fileID: 0}
+  japaneseLevel: {fileID: 0}
+  expRequired: 05000000370000006e000000d200000036010000f9010000a8020000a0860100a0860100a0860100a0860100
+  skills:
+  - skillID: att01
+    icon: {fileID: -6955944311479669981, guid: 9be6bf313b323bd41b9f0117c98d2ada, type: 3}
+    levels:
+    - skillName: "\u5E78\u798F\u7684\u5FC3\u9858 Lv.1"
+      description: "\u6BCF1\u79D2\n\u5411\u524D\u65B9\u767C\u5C04\u8774\u8776\u7D50"
+    - skillName: Happy Wish Lv.1
+      description: 'Fires a bowtie
+
+        forward 1s.'
+    - skillName: Happy Wish Lv.2
+      description: 'Fires 3 bowties
+
+        forward 1s.'
+    - skillName: Happy Wish Lv.3
+      description: 'Fires 3 bowties
+
+        in 4 directions 1s.
+
+        Bowties
+        pierce.'
+  - skillID: att02
+    icon: {fileID: 8590897716172291304, guid: 4fbfb37013d67df4a84c1b556a4fad2b, type: 3}
+    levels:
+    - skillName: "\u96B1\u8005\u7684\u5FC3\u9858 Lv.1"
+      description: "\u6BCF5\u79D2\n\u751F\u62101\u5F35\u5854\u7F85\u724C\u9632\u79A6\n\u4E0A\u9650\u70BA1"
+    - skillName: Hermit's Wish Lv.1
+      description: 'Every 5s.
+
+        Create 1 Tarot card
+
+        Max: 1'
+    - skillName: Hermit's Wish Lv.2
+      description: 'Every 5s.
+
+        Create 1 Tarot card
+
+        Max: 3'
+    - skillName: Hermit's Wish Lv.3
+      description: 'Every 5s.
+
+        Create 1 Tarot card
+
+        Max: 5
+
+        Full
+        cards: ATK UP'
+  - skillID: att03
+    icon: {fileID: -835551269821113185, guid: f2b42ba73499c96499c882e6d0d3ff7d, type: 3}
+    levels:
+    - skillName: "\u52C7\u6C23\u7684\u5FC3\u9858 Lv.1"
+      description: "\u4FEE\u5FA9\u9A5A\u559C\u6642\n10%\u6389\u843D\u5316\u599D\u54C1\n\u63A5\u89F8\u5F8C\u96A8\u6A5F\u63D0\u5347\u80FD\u529B"
+    - skillName: Courage Wish Lv.1
+      description: "When fixing Surprise\r\n5% drop Cosmetic\r\nRestores HP on contact\r"
+    - skillName: Courage Wish Lv.2
+      description: 'When fixing Surprise
+
+        5% chance to drop Cosmetic
+
+        Restores
+        HP on contact
+
+        Heal effect UP'
+    - skillName: Courage Wish Lv.3
+      description: 'When fixing Surprise
+
+        10% drop Cosmetic
+
+        Restores
+        HP on contact
+
+        Heal effect UP'
+  - skillID: att04
+    icon: {fileID: 5097077675332045752, guid: 39a6cdf68be324d40974ff452cde53b8, type: 3}
+    levels:
+    - skillName: "\u9003\u8D70\u7684\u5FC3\u9858 Lv.1"
+      description: "\u4F7F\u7528\u96E8\u5098\u570D\u7E5E\u81EA\u8EAB\n\u96E8\u5098\u6578\u70BA1"
+    - skillName: Escape Wish Lv.1
+      description: 'Umbrellas surround
+
+        Umbrellas: 1
+
+        Speed UP'
+    - skillName: Escape Wish Lv.2
+      description: 'Umbrellas surround
+
+        Umbrellas: 2
+
+        Speed UP'
+    - skillName: Escape Wish Lv.3
+      description: 'Umbrellas surround
+
+        Umbrellas: 4
+
+        25% stun small
+        targets
+
+        Speed UP'
+  - skillID: att05
+    icon: {fileID: -1373807407650131042, guid: 982629b2f869ad946b738ab9e5d6cae3, type: 3}
+    levels:
+    - skillName: "\u834A\u68D8\u7684\u5FC3\u9858 Lv.1"
+      description: "\u6BCF2\u79D2\u81EA\u52D5\u9396\u5B9A\n\u4F7F\u7528\u834A\u68D8\u5305\u8986\u76EE\u6A19"
+    - skillName: Thorn Wish Lv.1
+      description: 'Auto-locks 3.
+
+        Wraps target in thorns'
+    - skillName: Thorn Wish Lv.2
+      description: 'Auto-locks 3s.
+
+        Wraps 2 targets in thorns'
+    - skillName: Thorn Wish Lv.3
+      description: 'Auto-locks 3s.
+
+        Wraps 3 targets in thorns
+
+        Thorn
+        range UP'
+  - skillID: att06
+    icon: {fileID: -6472785017009975590, guid: 776a9d1da4f2ba641adaf3e3ef693ec5, type: 3}
+    levels:
+    - skillName: "\u672A\u4F86\u7684\u5FC3\u9858 Lv.1"
+      description: "\u6BCF1.5\u79D2\n\u767C\u5C04\u81EA\u52D5\u9396\u5B9A\u4EBA\u5076\u67B6\n\u9644\u52A0\u53CD\u5F481\u6B21"
+    - skillName: Future Wish Lv.1
+      description: 'Every 3s.
+
+        Fires a homing doll stand
+
+        Bounces
+        1 time'
+    - skillName: Future Wish Lv.2
+      description: 'Every 3s.
+
+        Fires 2 homing doll stands
+
+        Bounces
+        3 times'
+    - skillName: Future Wish Lv.3
+      description: 'Every 3s.
+
+        Fires 3 homing doll stands
+
+        Bounces
+        5 times'
+  - skillID: att07
+    icon: {fileID: 329252027008977923, guid: 8f94f9f305888a74b9160201db31c113, type: 3}
+    levels:
+    - skillName: "\u5922\u60F3\u7684\u5FC3\u9858 Lv.1"
+      description: "\u6BCF5\u79D2\u81EA\u52D5\u9396\u5B9A\n\u53EC\u559A\u5149\u8292\u7167\u8000\n\u9644\u52A0\u7DE9\u901F"
+    - skillName: Dream Wish Lv.1
+      description: 'Auto-locks 4s.
+
+        Summons light
+
+        Slows targets'
+    - skillName: Dream Wish Lv.2
+      description: 'Auto-locks 4s.
+
+        Summons large light
+
+        Slows targets'
+    - skillName: Dream Wish Lv.3
+      description: 'Auto-locks 4s.
+
+        Summons 2 large lights
+
+        Slows
+        targets'
+  upgradeUI: {fileID: 0}
+  skillUI:
+  - icon: {fileID: 0}
+    skillName: {fileID: 0}
+    description: {fileID: 0}
+    confirmButton: {fileID: 0}
+  - icon: {fileID: 0}
+    skillName: {fileID: 0}
+    description: {fileID: 0}
+    confirmButton: {fileID: 0}
+  - icon: {fileID: 0}
+    skillName: {fileID: 0}
+    description: {fileID: 0}
+    confirmButton: {fileID: 0}
+--- !u!4 &2034682593
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2034682591}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2045956655
 GameObject:
   m_ObjectHideFlags: 0
@@ -13583,6 +13986,8 @@ SceneRoots:
   - {fileID: 1870036288}
   - {fileID: 1800361084}
   - {fileID: 1990289381}
+  - {fileID: 2034682593}
+  - {fileID: 1522692341}
   - {fileID: 835131304}
   - {fileID: 837914129}
   - {fileID: 79258354}
@@ -13591,3 +13996,4 @@ SceneRoots:
   - {fileID: 1734259611}
   - {fileID: 2011250493}
   - {fileID: 1433102086}
+  - {fileID: 1206693490}

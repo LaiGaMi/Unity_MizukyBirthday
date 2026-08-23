@@ -388,13 +388,69 @@ public class Talk : MonoBehaviour
 
     void LoadJSON(string fileName)
     {
-        string path =
-            "Talk/" + fileName;
+        // -----------------------------------------------------
+        // 根據 mizuki.language 決定語言後綴
+        //
+        // 0 = 中文 → _TW
+        // 1 = English → _EN
+        // 2 = 日本語 → _JP
+        // -----------------------------------------------------
 
+        string languageSuffix = "_TW";
+
+
+        switch (mizuki.language)
+        {
+            case 0:
+                languageSuffix = "_TW";
+                break;
+
+            case 1:
+                languageSuffix = "_EN";
+                break;
+
+            case 2:
+                languageSuffix = "_JP";
+                break;
+
+            default:
+                languageSuffix = "_TW";
+                break;
+        }
+
+
+        // -----------------------------------------------------
+        // 組合完整檔名
+        //
+        // 例如：
+        //
+        // fileName = AAA
+        // language = 0
+        //
+        // 最後會尋找：
+        //
+        // Resources/Talk/AAA_TW.json
+        // -----------------------------------------------------
+
+        string localizedFileName =
+            fileName + languageSuffix;
+
+
+        string path =
+            "Talk/" + localizedFileName;
+
+
+        // -----------------------------------------------------
+        // 讀取 JSON
+        // -----------------------------------------------------
 
         TextAsset json =
             Resources.Load<TextAsset>(path);
 
+
+        // -----------------------------------------------------
+        // 找不到檔案
+        // -----------------------------------------------------
 
         if (json == null)
         {
@@ -410,6 +466,10 @@ public class Talk : MonoBehaviour
             return;
         }
 
+
+        // -----------------------------------------------------
+        // 解析 JSON
+        // -----------------------------------------------------
 
         dialogueFile =
             JsonUtility.FromJson<DialogueFile>(

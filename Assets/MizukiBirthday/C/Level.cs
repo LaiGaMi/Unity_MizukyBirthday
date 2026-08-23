@@ -5,17 +5,39 @@ using UnityEngine.UI;
 public class Level : MonoBehaviour
 {
     // =========================================================
+    // 語言設定
+    // =========================================================
+
+    [Header("Language Settings")]
+
+    // 是否為原始 Level
+    public bool isOriginal = true;
+
+    // 0 = 中文
+    // 1 = 英文
+    // 2 = 日文
+    [Range(0, 2)]
+    public int languageType = 0;
+
+
+    // 原始 Level 專用
+    [Header("Language Level References")]
+
+    public Level englishLevel;
+    public Level japaneseLevel;
+
+
+    // =========================================================
     // EXP 設定
     // =========================================================
 
-    // 每個等級所需要的 EXP
     public List<int> expRequired = new List<int>()
     {
-        100,   // Level 0 → Level 1
-        250,   // Level 1 → Level 2
-        450,   // Level 2 → Level 3
-        700,   // Level 3 → Level 4
-        1000   // Level 4 → Level 5
+        100,
+        250,
+        450,
+        700,
+        1000
     };
 
 
@@ -23,7 +45,6 @@ public class Level : MonoBehaviour
     // 技能資料
     // =========================================================
 
-    // 七個技能
     public List<SkillData> skills = new List<SkillData>();
 
 
@@ -31,7 +52,6 @@ public class Level : MonoBehaviour
     // 升級 UI
     // =========================================================
 
-    // 升級 UI 的總父級物件
     public GameObject upgradeUI;
 
 
@@ -45,12 +65,50 @@ public class Level : MonoBehaviour
     }
 
 
-    // 三個技能選擇 UI
     public SkillUI[] skillUI = new SkillUI[3];
 
 
-    // 本次抽中的三個技能
     private List<int> selectedSkills = new List<int>();
+
+
+    // =========================================================
+    // 取得目前語言的 Level
+    // =========================================================
+
+    private Level GetLanguageLevel()
+    {
+        // 如果自己不是原始 Level
+        // 就直接使用自己
+        if (!isOriginal)
+        {
+            return this;
+        }
+
+
+        switch (mizuki.language)
+        {
+            case 0:
+                // 中文
+                return this;
+
+            case 1:
+                // 英文
+                if (englishLevel != null)
+                    return englishLevel;
+                break;
+
+            case 2:
+                // 日文
+                if (japaneseLevel != null)
+                    return japaneseLevel;
+                break;
+        }
+
+
+        // 如果找不到語言 Level
+        // 就使用原始中文
+        return this;
+    }
 
 
     // =========================================================
@@ -59,21 +117,32 @@ public class Level : MonoBehaviour
 
     public void CheckLevelUp()
     {
+        // 非原始 Level 不執行遊戲邏輯
+        if (!isOriginal)
+            return;
+
+
         if (mizuki.level >= expRequired.Count)
         {
             return;
         }
+
 
         if (mizuki.exp >= expRequired[mizuki.level])
         {
             LevelUp();
         }
     }
-	
-	public void WaveCompleted()
-	{
-	    LevelUp();
-	}
+
+
+    public void WaveCompleted()
+    {
+        // 非原始 Level 不執行
+        if (!isOriginal)
+            return;
+
+        LevelUp();
+    }
 
 
     // =========================================================
@@ -86,13 +155,11 @@ public class Level : MonoBehaviour
 
         Debug.Log("升級！目前 Level：" + mizuki.level);
 
-        // 抽取三個技能
         ShowSkillChoices();
 
-        // 開啟整個升級 UI
         upgradeUI.SetActive(true);
-		
-		Time.timeScale = 0f;
+
+        Time.timeScale = 0f;
     }
 
 
@@ -107,12 +174,10 @@ public class Level : MonoBehaviour
         List<int> availableSkills = new List<int>();
 
 
-        // 檢查七個技能
         for (int i = 0; i < 7; i++)
         {
             int skillLevel = GetSkillLevel(i);
 
-            // 技能還沒到 3 級
             if (skillLevel < 3)
             {
                 availableSkills.Add(i);
@@ -120,7 +185,6 @@ public class Level : MonoBehaviour
         }
 
 
-        // 隨機抽取最多三個不同技能
         while (selectedSkills.Count < 3 && availableSkills.Count > 0)
         {
             int randomIndex = Random.Range(0, availableSkills.Count);
@@ -131,7 +195,6 @@ public class Level : MonoBehaviour
         }
 
 
-        // 顯示 UI
         for (int i = 0; i < 3; i++)
         {
             if (i < selectedSkills.Count)
@@ -156,22 +219,29 @@ public class Level : MonoBehaviour
     {
         int currentLevel = GetSkillLevel(skillIndex);
 
-        SkillData skill = skills[skillIndex];
+
+        // ⭐ 根據目前語言取得 Level
+        Level languageLevel = GetLanguageLevel();
 
 
-        // -----------------------------------------------------
+        // ⭐ 從對應語言 Level 取得技能
+        SkillData skill = languageLevel.skills[skillIndex];
+
+
+        // =====================================================
         // 圖示
-        // -----------------------------------------------------
+        // =====================================================
 
         skillUI[uiIndex].icon.sprite = skill.icon;
 
 
-        // -----------------------------------------------------
+        // =====================================================
         // 名稱與說明
-        // -----------------------------------------------------
+        // =====================================================
 
         SkillLevelData nextLevel =
             skill.levels[currentLevel + 1];
+
 
         skillUI[uiIndex].skillName.text =
             nextLevel.skillName;
@@ -180,9 +250,9 @@ public class Level : MonoBehaviour
             nextLevel.description;
 
 
-        // -----------------------------------------------------
+        // =====================================================
         // Button
-        // -----------------------------------------------------
+        // =====================================================
 
         skillUI[uiIndex].confirmButton.onClick.RemoveAllListeners();
 
@@ -202,7 +272,6 @@ public class Level : MonoBehaviour
 
     private void ConfirmSkill(int skillIndex)
     {
-        // 技能等級 +1
         AddSkillLevel(skillIndex);
 
 
@@ -214,10 +283,9 @@ public class Level : MonoBehaviour
         );
 
 
-        // 關閉整個升級 UI
         upgradeUI.SetActive(false);
-		
-		Time.timeScale = 1f;
+
+        Time.timeScale = 1f;
     }
 
 
