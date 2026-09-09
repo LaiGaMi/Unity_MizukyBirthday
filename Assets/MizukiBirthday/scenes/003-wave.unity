@@ -821,9 +821,9 @@ RectTransform:
   m_Children:
   - {fileID: 418831381}
   - {fileID: 586004212}
-  - {fileID: 1330533364}
   - {fileID: 952359520}
   - {fileID: 52470893}
+  - {fileID: 1330533364}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -15710,6 +15710,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d7a938bce1af3c64b81c1e9a6d28729c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isOriginal: 1
+  languageType: 0
+  englishLevel: {fileID: 0}
+  japaneseLevel: {fileID: 0}
   expRequired: 05000000370000006e000000d200000036010000f9010000a8020000a0860100a0860100a0860100a0860100
   skills:
   - skillID: att01
